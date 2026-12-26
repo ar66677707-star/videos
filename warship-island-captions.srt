@@ -1,0 +1,498 @@
+1
+00:00:00,250 --> 00:00:05,728
+In 1942, a warship escaped an entire
+navy by pretending to be an island.
+
+2
+00:00:05,828 --> 00:00:07,982
+She had one small gun, half a crew,
+
+3
+00:00:07,982 --> 00:00:10,386
+and a plan that sounds like a joke.
+
+4
+00:00:10,486 --> 00:00:11,837
+But it's a true story.
+
+5
+00:00:11,837 --> 00:00:13,748
+And this is how they did it.
+
+6
+00:00:14,498 --> 00:00:16,314
+March, 1942.
+
+7
+00:00:16,364 --> 00:00:18,732
+This is Java, in what is now Indonesia.
+
+8
+00:00:18,732 --> 00:00:22,450
+Back then, it was a Dutch
+colony, and it was about to fall.
+
+9
+00:00:22,550 --> 00:00:27,103
+In just a few days, Japan had smashed
+the Allied fleets around the island.
+
+10
+00:00:27,153 --> 00:00:29,405
+The ships that were left got one order.
+
+11
+00:00:29,405 --> 00:00:30,809
+Get to Australia.
+
+12
+00:00:31,159 --> 00:00:34,321
+In the port of Surabaya sat
+a little Dutch minesweeper,
+
+13
+00:00:34,321 --> 00:00:35,965
+the Abraham Crijnssen.
+
+14
+00:00:36,065 --> 00:00:37,839
+Her top speed was 15 knots.
+
+15
+00:00:37,839 --> 00:00:40,549
+That's about as fast as a good cyclist.
+
+16
+00:00:40,599 --> 00:00:44,130
+The destroyers hunting her could
+go more than twice as fast.
+
+17
+00:00:44,230 --> 00:00:47,019
+And her biggest gun
+was only 3 inches wide.
+
+18
+00:00:47,169 --> 00:00:48,360
+So she couldn't run.
+
+19
+00:00:48,360 --> 00:00:49,949
+And she couldn't fight.
+
+20
+00:00:50,049 --> 00:00:51,623
+That left one option.
+
+21
+00:00:51,673 --> 00:00:52,525
+Hide.
+
+22
+00:00:52,775 --> 00:00:55,051
+But how do you hide a ship on an open sea?
+
+23
+00:00:55,701 --> 00:00:57,023
+Well, look at the map.
+
+24
+00:00:57,023 --> 00:01:00,322
+Between Java and safety, there
+are thousands of islands.
+
+25
+00:01:00,372 --> 00:01:03,986
+From the air, most of them are
+just green lumps in blue water.
+
+26
+00:01:04,086 --> 00:01:06,170
+So the captain, Anthonie van Miert,
+
+27
+00:01:06,170 --> 00:01:08,023
+gave a very strange order.
+
+28
+00:01:08,023 --> 00:01:09,386
+Make us one more.
+
+29
+00:01:09,836 --> 00:01:12,484
+First, he gathered his crew
+and gave them a choice.
+
+30
+00:01:12,484 --> 00:01:14,322
+Come with me, or get off now.
+
+31
+00:01:14,422 --> 00:01:16,247
+About half of them got off.
+
+32
+00:01:16,597 --> 00:01:18,160
+The rest got to work.
+
+33
+00:01:18,210 --> 00:01:20,059
+They covered the ship with nets.
+
+34
+00:01:20,059 --> 00:01:23,192
+Then they cut branches and
+leaves, and buried everything.
+
+35
+00:01:23,192 --> 00:01:25,445
+The deck, the funnel, even the gun.
+
+36
+00:01:25,545 --> 00:01:29,047
+Any metal that still showed
+was painted to look like rock.
+
+37
+00:01:29,197 --> 00:01:31,512
+From far away, the warship was gone.
+
+38
+00:01:31,562 --> 00:01:34,445
+In her place was a
+slightly suspicious garden.
+
+39
+00:01:35,195 --> 00:01:37,012
+There was just one problem.
+
+40
+00:01:37,112 --> 00:01:38,647
+Islands don't move.
+
+41
+00:01:38,997 --> 00:01:40,981
+So they made two simple rules.
+
+42
+00:01:41,031 --> 00:01:43,914
+Rule one. By day, stop
+close to a real island,
+
+43
+00:01:43,914 --> 00:01:46,240
+drop the anchor, and do nothing.
+
+44
+00:01:46,390 --> 00:01:48,677
+Rule two. Only sail in the dark.
+
+45
+00:01:48,927 --> 00:01:50,592
+And there was one more job.
+
+46
+00:01:50,592 --> 00:01:54,225
+Cut branches die, and a dead
+brown island looks very wrong.
+
+47
+00:01:54,275 --> 00:01:56,745
+So at every stop, the
+crew cut fresh leaves,
+
+48
+00:01:56,745 --> 00:01:59,054
+and dressed the ship all over again.
+
+49
+00:01:59,804 --> 00:02:02,086
+March 6. 9:30 at night.
+
+50
+00:02:02,186 --> 00:02:04,485
+No lights. Every window covered.
+
+51
+00:02:04,585 --> 00:02:07,627
+And very quietly, an
+island leaves the harbor.
+
+52
+00:02:08,077 --> 00:02:11,044
+By morning, she reaches some
+small islands near Madura.
+
+53
+00:02:11,044 --> 00:02:13,708
+And there, the crew
+sees something terrible.
+
+54
+00:02:13,858 --> 00:02:15,289
+Two of her sister ships.
+
+55
+00:02:15,289 --> 00:02:17,738
+And they still look exactly like ships.
+
+56
+00:02:17,938 --> 00:02:20,652
+Van Miert doesn't want
+to be anywhere near them.
+
+57
+00:02:20,652 --> 00:02:23,772
+He moves away, and drops
+his anchor somewhere else.
+
+58
+00:02:23,922 --> 00:02:25,528
+He was right to worry.
+
+59
+00:02:25,578 --> 00:02:28,046
+That same day, a Japanese
+plane spotted them.
+
+60
+00:02:28,046 --> 00:02:30,512
+By the next night, both ships were gone.
+
+61
+00:02:30,612 --> 00:02:32,285
+One was sunk by her own crew.
+
+62
+00:02:32,285 --> 00:02:34,314
+The other was caught by a destroyer,
+
+63
+00:02:34,314 --> 00:02:36,491
+and more than twenty sailors died.
+
+64
+00:02:37,141 --> 00:02:38,757
+The island kept going.
+
+65
+00:02:38,857 --> 00:02:40,573
+The next stop was Kangean.
+
+66
+00:02:40,573 --> 00:02:42,174
+Fresh leaves. Sit still.
+
+67
+00:02:42,174 --> 00:02:43,454
+Wait for dark.
+
+68
+00:02:43,704 --> 00:02:45,441
+Then came the worst part.
+
+69
+00:02:45,441 --> 00:02:49,166
+The Bali Sea. Open water,
+with nothing to hide behind.
+
+70
+00:02:49,316 --> 00:02:52,085
+Around eleven at night,
+a dark shape appears.
+
+71
+00:02:52,335 --> 00:02:53,953
+Nobody knows what it is.
+
+72
+00:02:53,953 --> 00:02:55,456
+An enemy ship? A rock?
+
+73
+00:02:55,456 --> 00:02:57,555
+Another very nervous island?
+
+74
+00:02:57,705 --> 00:02:59,253
+They don't wait to find out.
+
+75
+00:02:59,253 --> 00:03:01,342
+They change course, and slip away.
+
+76
+00:03:01,792 --> 00:03:04,726
+In the morning, they reach
+a quiet bay on Sumbawa.
+
+77
+00:03:04,726 --> 00:03:06,932
+And finally, there is good news.
+
+78
+00:03:06,982 --> 00:03:10,343
+The people there say there are
+no Japanese soldiers on the
+
+79
+00:03:10,343 --> 00:03:13,466
+island. And nobody has
+seen a plane in four days.
+
+80
+00:03:13,716 --> 00:03:16,905
+That night, the ship races
+through a narrow gap called the
+
+81
+00:03:16,905 --> 00:03:19,521
+Alas Strait, almost as fast as she can go.
+
+82
+00:03:19,621 --> 00:03:22,364
+And on the other side is the Indian Ocean.
+
+83
+00:03:23,114 --> 00:03:25,581
+Out here, there were no islands to copy.
+
+84
+00:03:25,581 --> 00:03:28,208
+So the crew threw the
+whole jungle overboard.
+
+85
+00:03:28,208 --> 00:03:29,799
+She was a ship again.
+
+86
+00:03:30,049 --> 00:03:31,947
+Now there was one last enemy.
+
+87
+00:03:31,947 --> 00:03:33,233
+The fuel tank.
+
+88
+00:03:33,283 --> 00:03:35,931
+She slowed down, to save every drop.
+
+89
+00:03:36,081 --> 00:03:39,151
+On March 13, they saw
+the coast of Australia.
+
+90
+00:03:39,251 --> 00:03:42,816
+Two days later, she sailed into
+the little port of Geraldton.
+
+91
+00:03:42,916 --> 00:03:45,375
+Four ships of her kind
+had been in Surabaya.
+
+92
+00:03:45,375 --> 00:03:47,573
+She was the only one that made it.
+
+93
+00:03:48,323 --> 00:03:50,888
+So, did the disguise really fool anyone?
+
+94
+00:03:50,988 --> 00:03:52,748
+Honestly, we can't prove it.
+
+95
+00:03:52,748 --> 00:03:56,574
+Nobody knows if a pilot ever
+looked down at her and wondered.
+
+96
+00:03:56,724 --> 00:03:59,549
+But think about what that
+pilot was looking for.
+
+97
+00:03:59,599 --> 00:04:01,290
+A grey shape. Straight lines.
+
+98
+00:04:01,290 --> 00:04:03,128
+A white trail on the water.
+
+99
+00:04:03,228 --> 00:04:04,983
+She gave him none of those.
+
+100
+00:04:05,183 --> 00:04:07,782
+The best hiding place
+isn't where nobody looks.
+
+101
+00:04:07,782 --> 00:04:10,987
+It's where everybody looks,
+and sees something boring.
+
+102
+00:04:11,637 --> 00:04:14,086
+After that, she joined
+the Australian navy,
+
+103
+00:04:14,086 --> 00:04:15,796
+and guarded other ships.
+
+104
+00:04:15,845 --> 00:04:17,808
+There was even an argument on board.
+
+105
+00:04:17,808 --> 00:04:19,868
+Whose picture should hang on the wall?
+
+106
+00:04:19,868 --> 00:04:22,130
+The Dutch queen, or the British king?
+
+107
+00:04:22,230 --> 00:04:25,243
+The queen won. The king
+went to the captain's cabin.
+
+108
+00:04:25,693 --> 00:04:27,152
+And she's still around.
+
+109
+00:04:27,152 --> 00:04:29,585
+Today, she's a museum ship in Den Helder,
+
+110
+00:04:29,585 --> 00:04:31,078
+in the Netherlands.
+
+111
+00:04:31,428 --> 00:04:33,697
+The enemy was hunting for a warship.
+
+112
+00:04:33,847 --> 00:04:36,168
+Nobody thought to question the bushes.
+
+113
+00:04:37,118 --> 00:04:39,560
+If you like strange, true
+stories from the sea,
+
+114
+00:04:39,560 --> 00:04:42,108
+subscribe. There are
+more of them out there.
+
+115
+00:04:42,158 --> 00:04:44,311
+Some of them are probably hiding.
